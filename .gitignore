@@ -1,0 +1,11 @@
+node_modules/
+data/
+*.log
+*.tar
+*.png
+.env
+
+*.mq5
+*.mqh
+*.mq4
+*.zip

@@ -1,0 +1,17 @@
+[Unit]
+Description=machaliiBOT portal
+After=network-online.target
+[Service]
+DynamicUser=yes
+StateDirectory=machalii
+Environment=DATA=/var/lib/machalii
+WorkingDirectory=/opt/machalii
+ExecStart=/usr/bin/node server.cjs
+Restart=on-failure
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+UMask=0077
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,24 @@
+{
+  "name": "machaliibot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.cjs",
+  "scripts": {
+    "test": "node test.cjs",
+    "start": "node server.cjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/naitwapoh/machaliibot.git"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/naitwapoh/machaliibot/issues"
+  },
+  "homepage": "https://github.com/naitwapoh/machaliibot#readme",
+  "devDependencies": {
+    "playwright-core": "^1.66.0"
+  }
+}

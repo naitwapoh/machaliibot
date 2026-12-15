@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>machaliiBOT · Trading workspace</title><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<body><header><nav><a class="brand" href="/"><svg width="32" height="32" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#cdff56"/><path d="M6 22V12l5-3v13m5 0V15l4-3v10m5 0V6" fill="none" stroke="#112122" stroke-width="3"/></svg>machalii<b>BOT</b></a>
+<button id="help">Setup guide</button><button class="outline" id="login">Sign in</button></nav></header>
+<main>
+<section id="home">
+<div class="hero"><div class="pitch"><small><i></i> METATRADER 5 &nbsp; / &nbsp; FOREX</small>
+<h1>One strategy.<br><em>Every account.</em></h1>
+<p>Connect your broker and prop firm accounts. Choose where the FlipFX strategy trades and pause new entries from one place.</p>
+<button class="lime" id="create">Create workspace &nbsp; ↗</button><button id="how">How it works</button>
+</div>
+<div class="visual"><div class="ticker">EUR/USD <span>15 min</span><small>STRATEGY EXAMPLE</small></div>
+<svg id="plot" viewBox="0 0 520 330" role="img" aria-label="Illustration of a bullish structure break and flip zone retest"></svg>
+<div class="legend"><span>● &nbsp; EMA 9</span><span>▧ &nbsp; Flip zone</span><span>↗ &nbsp; Long setup</span></div></div></div>
+<div class="steps"><article><small>01 &nbsp; / &nbsp; CONNECT</small><h3>Pair your terminal</h3><p>Install the EA on desktop MT5. Your broker password stays in your terminal.</p></article>
+<article><small>02 &nbsp; / &nbsp; VERIFY</small><h3>Review the account</h3><p>Check the server, account type, lot size and position limit before activation.</p></article>
+<article><small>03 &nbsp; / &nbsp; CONTROL</small><h3>Activate individually</h3><p>Enable new entries per account. Keep MT5 running on your computer or VPS.</p></article></div>
+</section>
+<section id="desk" hidden><div class="row"><div><small>WORKSPACE &nbsp; / &nbsp; FLIPFX</small><h2>Trading accounts</h2></div><button class="lime" id="add">＋ Connect account</button></div>
+<div id="stats"></div><div id="cards"></div>
+<p id="notice" role="status"></p>
+<button id="backup">View workspace key</button><a class="download" href="/Machalii.ex5" download>Download EA ↓</a></section>
+<footer><b>machaliiBOT</b><span>Trading can result in loss. Check your firm's EA rules before activation. No returns are guaranteed.</span></footer>
+</main><dialog><form id="form"><button id="close" type="button" aria-label="Close">×</button><div id="content"></div><p id="error" role="alert"></p></form></dialog></body></html>

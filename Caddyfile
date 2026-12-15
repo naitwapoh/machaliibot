@@ -1,0 +1,6 @@
+srv2211706.hstgr.cloud {
+    header Strict-Transport-Security "max-age=86400"
+    reverse_proxy 127.0.0.1:3647 {
+        header_up X-Real-IP {remote_host}
+    }
+}
